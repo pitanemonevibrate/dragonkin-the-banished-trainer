@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pitanemonevibrate.github.io/dragonkin-the-banished-trainer/sitemap.xml
